@@ -1,0 +1,145 @@
+{
+  "device_id": "liwa-pi-001",
+  "sample_seconds": 5,
+  "max_queue": 10000,
+  "uplink": {
+    "url": "",
+    "token_env": "SENTINEL_TOKEN"
+  },
+  "sensors": [
+    {
+      "id": "temperature",
+      "label": "Water temperature",
+      "unit": "C",
+      "driver": "ds18b20",
+      "device_id": "28-REPLACE_ME",
+      "enabled": false,
+      "limits": {}
+    },
+    {
+      "id": "ph",
+      "label": "pH",
+      "unit": "",
+      "driver": "ads1115",
+      "address": 72,
+      "channel": 0,
+      "max_input_v": 3.3,
+      "calibration": [],
+      "enabled": false,
+      "limits": {}
+    },
+    {
+      "id": "ec",
+      "label": "Conductivity",
+      "unit": "mS/cm",
+      "driver": "ads1115",
+      "address": 72,
+      "channel": 1,
+      "max_input_v": 3.3,
+      "calibration": [],
+      "enabled": false,
+      "limits": {}
+    },
+    {
+      "id": "turbidity",
+      "label": "Turbidity",
+      "unit": "NTU",
+      "driver": "ads1115",
+      "address": 72,
+      "channel": 2,
+      "max_input_v": 3.3,
+      "calibration": [],
+      "enabled": false,
+      "limits": {}
+    },
+    {
+      "id": "soil",
+      "label": "Soil moisture",
+      "unit": "%",
+      "driver": "ads1115",
+      "address": 72,
+      "channel": 3,
+      "max_input_v": 3.3,
+      "calibration": [],
+      "enabled": false,
+      "limits": {}
+    },
+    {
+      "id": "orp",
+      "label": "ORP",
+      "unit": "mV",
+      "driver": "modbus",
+      "port": "/dev/ttyUSB0",
+      "slave": 1,
+      "baudrate": 9600,
+      "parity": "N",
+      "stopbits": 1,
+      "register": null,
+      "decimals": 0,
+      "functioncode": 3,
+      "signed": true,
+      "scale": 1,
+      "offset": 0,
+      "enabled": false,
+      "limits": {}
+    },
+    {
+      "id": "soil_temperature",
+      "label": "Soil temperature",
+      "unit": "C",
+      "driver": "ds18b20",
+      "device_id": "28-REPLACE_SOIL_PROBE",
+      "enabled": false,
+      "limits": {}
+    },
+    {
+      "id": "air_temperature",
+      "label": "Air temperature",
+      "unit": "C",
+      "driver": "bme280",
+      "address": 118,
+      "field": "temperature",
+      "enabled": false,
+      "limits": {}
+    },
+    {
+      "id": "air_relative_humidity",
+      "label": "Air humidity",
+      "unit": "%",
+      "driver": "bme280",
+      "address": 118,
+      "field": "relative_humidity",
+      "enabled": false,
+      "limits": {}
+    },
+    {
+      "id": "air_pressure",
+      "label": "Air pressure",
+      "unit": "hPa",
+      "driver": "bme280",
+      "address": 118,
+      "field": "pressure",
+      "enabled": false,
+      "limits": {}
+    },
+    {
+      "id": "oxygen",
+      "label": "Dissolved oxygen",
+      "unit": "mg/L",
+      "driver": "modbus",
+      "port": "/dev/ttyUSB0",
+      "slave": 2,
+      "baudrate": 9600,
+      "parity": "N",
+      "stopbits": 1,
+      "register": null,
+      "decimals": 0,
+      "functioncode": 3,
+      "signed": false,
+      "scale": 1,
+      "offset": 0,
+      "enabled": false,
+      "limits": {}
+    }
+  ]
+}
