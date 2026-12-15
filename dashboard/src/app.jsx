@@ -120,7 +120,7 @@ export default function App() {
             SIMULATED SENSOR DEMO
             <br />
             Login: <b>admin</b> / <b>admin</b>. This frontend gate is not
-            security. Use fictional data only.
+            security.
           </div>
           <Field
             label="Username"
@@ -162,9 +162,9 @@ export default function App() {
           ))}
         </nav>
         <div className="sidebar-bottom">
-          <Badge>DEMO WORKSPACE</Badge>
+          <Badge>WORKSPACE</Badge>
           <p>
-            Fictional locations and synthetic readings. No physical sensors
+             physical sensors
             connected.
           </p>
           <button
@@ -185,7 +185,7 @@ export default function App() {
             <small>
               {" "}
               /{" "}
-              {pi_mode ? "Python gateway + SQLite" : "Standalone browser demo"}
+              {pi_mode ? "Python gateway + SQLite" : ""}
             </small>
           </div>
           <div className="row">
