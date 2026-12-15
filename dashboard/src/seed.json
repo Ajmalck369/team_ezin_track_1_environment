@@ -1,0 +1,164 @@
+{
+  "farms": [
+    {
+      "id": "farm_1",
+      "name": "Mezaira\u2019a date grove",
+      "lat": 23.139,
+      "lon": 53.792,
+      "crop": "Date palms",
+      "kind": "farm",
+      "node": "RPI-001",
+      "scenario": "normal",
+      "battery": 86,
+      "signal": -65,
+      "online": true,
+      "values": {
+        "temperature": 28.4,
+        "ph": 7.2,
+        "ec": 2.1,
+        "tds": 1344,
+        "turbidity": 2.3,
+        "orp": 280,
+        "oxygen": 6.5,
+        "soil_moisture": 37
+      },
+      "history": []
+    },
+    {
+      "id": "farm_2",
+      "name": "Liwa east nursery",
+      "lat": 23.108,
+      "lon": 53.843,
+      "crop": "Vegetables",
+      "kind": "farm",
+      "node": "RPI-002",
+      "scenario": "normal",
+      "battery": 82,
+      "signal": -66,
+      "online": true,
+      "values": {
+        "temperature": 28.4,
+        "ph": 7.2,
+        "ec": 2.1,
+        "tds": 1344,
+        "turbidity": 2.3,
+        "orp": 280,
+        "oxygen": 6.5,
+        "soil_moisture": 37
+      },
+      "history": []
+    },
+    {
+      "id": "farm_3",
+      "name": "Oasis soil station",
+      "lat": 23.132,
+      "lon": 53.722,
+      "crop": "Tomatoes",
+      "kind": "soil",
+      "node": "RPI-003",
+      "scenario": "normal",
+      "battery": 78,
+      "signal": -67,
+      "online": true,
+      "values": {
+        "temperature": 28.4,
+        "ph": 7.2,
+        "ec": 2.1,
+        "tds": 1344,
+        "turbidity": 2.3,
+        "orp": 280,
+        "oxygen": 6.5,
+        "soil_moisture": 37
+      },
+      "history": []
+    },
+    {
+      "id": "farm_4",
+      "name": "Western palm plot",
+      "lat": 23.075,
+      "lon": 53.675,
+      "crop": "Date palms",
+      "kind": "farm",
+      "node": "RPI-004",
+      "scenario": "normal",
+      "battery": 74,
+      "signal": -68,
+      "online": true,
+      "values": {
+        "temperature": 28.4,
+        "ph": 7.2,
+        "ec": 2.1,
+        "tds": 1344,
+        "turbidity": 2.3,
+        "orp": 280,
+        "oxygen": 6.5,
+        "soil_moisture": 37
+      },
+      "history": []
+    },
+    {
+      "id": "farm_5",
+      "name": "Liwa livestock yard",
+      "lat": 23.159,
+      "lon": 53.765,
+      "crop": "Livestock",
+      "kind": "livestock",
+      "node": "RPI-005",
+      "scenario": "normal",
+      "battery": 70,
+      "signal": -69,
+      "online": true,
+      "values": {
+        "temperature": 28.4,
+        "ph": 7.2,
+        "ec": 2.1,
+        "tds": 1344,
+        "turbidity": 2.3,
+        "orp": 280,
+        "oxygen": 6.5,
+        "soil_moisture": 37
+      },
+      "history": []
+    },
+    {
+      "id": "farm_6",
+      "name": "Marine tank laboratory",
+      "lat": 23.117,
+      "lon": 53.808,
+      "crop": "Controlled seawater tank",
+      "kind": "marine",
+      "node": "RPI-006",
+      "scenario": "normal",
+      "battery": 66,
+      "signal": -70,
+      "online": true,
+      "values": {
+        "temperature": 28.4,
+        "ph": 7.2,
+        "ec": 2.1,
+        "tds": 1344,
+        "turbidity": 2.3,
+        "orp": 280,
+        "oxygen": 6.5,
+        "soil_moisture": 37
+      },
+      "history": []
+    }
+  ],
+  "alerts": [],
+  "plots": [],
+  "livestock": [],
+  "volunteers": [],
+  "tasks": [
+    {
+      "id": "cleanup_1",
+      "name": "Demo canal-side litter survey",
+      "location": "Liwa - illustrative task",
+      "status": "draft"
+    }
+  ],
+  "care": [],
+  "weather": {},
+  "source": "SIMULATED",
+  "updated_at": null
+}
